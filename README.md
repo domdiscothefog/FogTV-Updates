@@ -1,6 +1,6 @@
 # FogTV
 
-Fertige App für Amazon Fire TV (Fire OS), aktuell **V1.2**.
+Fertige App für Amazon Fire TV (Fire OS), aktuell **V1.3**.
 
 Installieren: im Fire TV die App „Downloader“ öffnen und eingeben:
 
